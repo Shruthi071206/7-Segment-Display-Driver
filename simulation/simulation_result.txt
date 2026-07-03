@@ -1,0 +1,29 @@
+Simulation Results
+
+Tool Used:
+Xilinx Vivado
+
+Simulation Type:
+Behavioral Simulation
+
+Test Cases:
+
+Input = 0 (0000) -> Output = 1000000
+Input = 1 (0001) -> Output = 1111001
+Input = 2 (0010) -> Output = 0100100
+Input = 3 (0011) -> Output = 0110000
+Input = 4 (0100) -> Output = 0011001
+Input = 5 (0101) -> Output = 0010010
+Input = 6 (0110) -> Output = 0000010
+Input = 7 (0111) -> Output = 1111000
+Input = 8 (1000) -> Output = 0000000
+Input = 9 (1001) -> Output = 0010000
+Input = A (1010) -> Output = 0001000
+Input = B (1011) -> Output = 0000011
+Input = C (1100) -> Output = 1000110
+Input = D (1101) -> Output = 0100001
+Input = E (1110) -> Output = 0000110
+Input = F (1111) -> Output = 0001110
+
+Result:
+The simulation executed successfully and the output matched the expected 7-segment display encoding for all hexadecimal inputs (0–F).
